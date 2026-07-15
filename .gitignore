@@ -1,0 +1,18 @@
+# IntelliJ
+.idea/
+
+# Maven
+target/
+
+# Reports
+reports/
+
+# Screenshots
+screenshots/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
