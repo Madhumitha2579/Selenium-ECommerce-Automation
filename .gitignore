@@ -1,7 +1,6 @@
 # IntelliJ
 .idea/
 
-# Maven
 target/
 
 # Reports
